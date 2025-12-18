@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Layout Mockup Dengan Semantik HTML</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="wrapper">
+    <div id="container">
+			<header><img src="images/Header.jpg"></header>
+        <nav>
+            <ul>
+                <li><a href="index.php">Beranda</a></li>
+				<li><a href="artikel.php" class="active">Artikel</a></li>
+                <li><a href="profil.php" class="active">Profil</a>
+					<ul class="submenu">
+						<li><a href="#">Hub Kami</a></li>
+						<li><a href="#">Tentang Kami</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </nav>
+        <article>
+            <div id="single">
+                <div id="t-images" style="background: url('images/article1.jpg')">&nbsp;</div>
+                <h2>Tanah Karo Simalem</h2>
+                <p>
+                    Tanah Karo merupakan daerah yang memiliki keindahan alam luar biasa.
+                    Banyak tempat wisata menarik seperti Gunung Sibayak dan Air Terjun Sipiso-piso.
+                </p>
+                <div id="more"><a href="more1.php">Baca Selengkapnya</a></div>
+            </div>
+
+            <div id="single">
+                <div id="t-images" style="background: url('images/article2.jpg')">&nbsp;</div>
+                <h2>Pertanian di Tanah Karo</h2>
+                <p>
+                    Mayoritas penduduk Tanah Karo bekerja di sektor pertanian.
+                    Komoditas unggulan seperti sayuran dan buah-buahan menjadi sumber ekonomi utama.
+                </p>
+                <div id="more"><a href="more2.php">Baca Selengkapnya</a></div>
+            </div>
+			
+			<div id="single">
+                <div id="t-images" style="background: url('images/article3.jpg')">&nbsp;</div>
+                <h2>Budaya dan Tradisi Karo</h2>
+                <p>
+                    Suku Karo memiliki adat istiadat yang unik dan kaya.
+					Pesta tahunan serta tradisi gotong royong mempererat hubungan antarwarga.
+                </p>
+                <div id="more"><a href="more3.php">Baca Selengkapnya</a></div>
+            </div>
+			
+			<div id="single">
+                <div id="t-images" style="background: url('images/article4.jpg')">&nbsp;</div>
+                <h2>Wisata Alam Tanah Karo</h2>
+                <p>
+                   Keindahan panorama alam Tanah Karo menarik wisatawan dari berbagai daerah.
+				   Tempat seperti Bukit Gundaling dan Danau Lau Kawar menjadi favorit pengunjung.
+                </p>
+                <div id="more"><a href="more4.php">Baca Selengkapnya</a></div>
+            </div>		
+        </article>
+        <aside>
+            <li class="widget">
+                <h2>Berita Populer</h2>
+					<ul>
+						<li><a href="#">Wisata Alam Gunung Sibayak Ramai Pengunjung</a></li>
+						<li><a href="#">Panorama Air Terjun Sipiso-piso Memukau Wisatawan</a></li>
+						<li><a href="#">Kuliner Khas Karo Jadi Daya Tarik Wisata</a></li>
+					</ul>
+            </li>
+            <li class="widget">
+                <h2>Artikel Populer</h2>
+					<ul>
+						<li><a href="#">Artikel 1</a></li>
+						<li><a href="#">Artikel 2</a></li>
+						<li><a href="#">Artikel 3</a></li>
+					</ul>
+            </li>
+            <li class="widget">
+                <h2>Berita Selanjutnya</h2>
+					<ul>
+						<li><a href="#">Festival Bunga dan Buah di Berastagi</a></li>
+						<li><a href="#">Petani Karo Panen Stroberi di Lereng Gunung</a></li>
+						<li><a href="#">Mengenal Budaya dan Tradisi Suku Karo</a></li>
+					</ul>
+            </li>
+			
+        </aside>
+		<footer>
+			<div id="column">
+			<h2>INFORMASI WISATA</h2>
+			Gunung Sibayak<br>
+			Air Terjun Sipiso-piso<br>
+			Pasar Buah Berastagi<br>
+			Bukit Gundaling<br>
+			Danau Lau Kawar<br>
+			Portal SIA<br>
+			Kebun Stroberi<br>
+			Taman Alam Lumbini
+		
+			</div>
+			<div id="column">
+			<h2>JAM KUNJUNGAN</h2>
+			Senin - Jumat : 08.00 - 17.00<br>
+			Sabtu - Minggu : 07.00 - 18.00<br><br>
+			Untuk info lebih lanjut, hubungi kami di:<br> <a href="#">tanahkaro@gmail.com
+			</a>
+		
+			</div>
+			<div id="column">
+			<h2>KONTAK & LOKASI</h2>
+			Berastagi, Kabupaten Karo, Sumatera Utara
+			Tel: +62-61-6615683
+			<a href="#">tanahkaro@gmail.com
+	
+			</div>
+		</footer>		
+    </div>
+</div>
+</body>
+</html>
